@@ -76,6 +76,13 @@ def _install(args: argparse.Namespace) -> int:
     return 0
 
 
+def _mcp(args: argparse.Namespace) -> int:
+    from enrichfold.mcp_server import main as serve
+
+    serve()
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     from enrichfold.install import CLIENTS
 
@@ -97,6 +104,9 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("doctor", help="version, MCP extra and engine status")
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=_doctor)
+
+    p = sub.add_parser("mcp", help="run the MCP server over stdio")
+    p.set_defaults(func=_mcp)
 
     p = sub.add_parser("install", help="register the MCP server in a client")
     p.add_argument("client", choices=CLIENTS)

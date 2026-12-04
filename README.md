@@ -1,5 +1,7 @@
 # Enrichfold
 
+<!-- mcp-name: io.github.Mihailorama/enrichfold -->
+
 Provider-neutral, provenance-first entity enrichment for people and companies.
 
 [Website](https://mihailorama.github.io/enrichfold/) · [PyPI](https://pypi.org/project/enrichfold/) · [npm](https://www.npmjs.com/package/@mihailorama/enrichfold)

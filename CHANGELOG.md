@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.11.1 — 2026-12-04
+
+- `enrichfold mcp` runs the MCP server, so `uvx --with mcp enrichfold mcp`
+  works without a local install. Listed in the official MCP Registry as
+  `io.github.Mihailorama/enrichfold` (`server.json`).
+
 ## 0.11.0 — 2026-12-04
 
 - Add the `enrichfold` CLI (`search`, `list-engines`, `doctor`, `install`) and
