@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 0.11.0 — 2026-12-04
+
+- Add the `enrichfold` CLI (`search`, `list-engines`, `doctor`, `install`) and
+  the `enrichfold-mcp` stdio MCP server with `search`, `list_engines` and
+  `answer` tools (`pip install "enrichfold[mcp]"`, works with mcp 1.x and 2.x).
+- `enrichfold install claude|codex|cursor|vscode|generic` registers the server
+  in a client. Agent instructions at
+  https://mihailorama.github.io/enrichfold/install.md.
+
 ## 0.10.0 — 2026-11-27
 
 - Add the `twingly` news search engine (Twingly News Search API,

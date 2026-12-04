@@ -368,6 +368,21 @@ pip install enrichfold
 pip install 'enrichfold[search]'
 ```
 
+### MCP server and CLI
+
+```bash
+pip install "enrichfold[mcp]"
+enrichfold install claude   # or codex, cursor, vscode, generic
+enrichfold doctor           # version, MCP extra, engines with keys
+enrichfold search "example.com company"
+```
+
+`enrichfold-mcp` is a stdio MCP server with three tools: `search` (fused
+multi-engine results), `list_engines` (key status) and `answer` (cited answer
+from Perplexity, Gemini, OpenAI or OpenRouter, model required). Keys come from
+the environment. Agent setup instructions:
+https://mihailorama.github.io/enrichfold/install.md
+
 ### TypeScript / Node.js
 
 The TypeScript companion currently exposes the same offline company identity
