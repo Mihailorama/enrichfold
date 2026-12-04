@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Enrichfold is an open-source, provenance-first entity enrichment library for people and companies.">
+  <meta name="description" content="Enrich companies and people from 19 search engines, 4 answer engines and people-data catalogs, keeping the source, date and confidence behind every field. Open source, MIT.">
   <meta name="theme-color" content="#f4f1e9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="Enrichfold | Enrichment you can audit">
-  <meta property="og:description" content="Resolve people and companies without losing the source behind each field.">
+  <meta property="og:description" content="Company and people enrichment from 23 sources, with the proof behind every field.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mihailorama.github.io/enrichfold/">
   <meta property="og:image" content="https://mihailorama.github.io/enrichfold/assets/evidence-fold.png">
@@ -231,6 +231,45 @@
 
     .proof-item p { margin-bottom: 0; color: var(--muted); font-size: .95rem; }
 
+    .usecases {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .usecase, .provider-group {
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    .usecase p, .provider-group p { margin-bottom: 0; color: var(--muted); font-size: .93rem; }
+
+    .section-head { max-width: 760px; margin-bottom: 48px; }
+    .section-head p { color: var(--muted); }
+
+    .provider-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .provider-group ul {
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .provider-group li {
+      padding: 8px 0;
+      border-top: 1px solid var(--line);
+      font-weight: 650;
+      font-size: .95rem;
+    }
+
+    .provider-group li span { display: block; color: var(--muted); font-weight: 400; font-size: .84rem; }
+
     .keenable {
       background: var(--ink);
       color: var(--bg);
@@ -321,6 +360,8 @@
       .hero-art { width: min(760px, 100%); transform: none; }
       .section-grid { grid-template-columns: 1fr; }
       .section-copy { position: static; }
+      .usecases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .provider-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .quickstart { grid-template-columns: 1fr; padding: 52px; }
     }
 
@@ -336,6 +377,7 @@
       .actions { flex-direction: column; }
       .button { width: 100%; }
       .principles { grid-template-columns: 1fr; }
+      .usecases, .provider-grid { grid-template-columns: 1fr; }
       .principle { padding: 24px 0; }
       .principle + .principle { padding-left: 0; border-top: 1px solid var(--line); border-left: 0; }
       section { padding: 86px 0; }
@@ -377,10 +419,10 @@
       Enrichfold
     </a>
     <nav aria-label="Primary navigation">
+      <a href="#use-cases">Use cases</a>
+      <a href="#providers">Providers</a>
       <a href="#why">Why Enrichfold</a>
       <a href="#search">Search</a>
-      <a href="#treg">Treg</a>
-      <a href="#keenable">Keenable</a>
       <a href="#quickstart">Install</a>
       <a href="https://github.com/Mihailorama/enrichfold">GitHub</a>
     </nav>
@@ -389,11 +431,12 @@
   <main id="top">
     <div class="shell hero">
       <div class="hero-copy">
-        <p class="eyebrow">Open-source entity enrichment · v0.7.0</p>
+        <p class="eyebrow">Open-source company and people enrichment · v0.10.0</p>
         <h1><span class="hero-line">Enrichment</span><span class="hero-line">you can audit.</span></h1>
-        <p>Resolve people and companies without losing the source behind each field.</p>
+        <p>Fill in company and contact records from 23 data sources, from web search and Google SERP to news and people catalogs. Every field keeps its source URL, date and confidence, so your team knows what it can trust before it reaches the CRM.</p>
         <div class="actions">
-          <a class="button primary" href="#quickstart">Install with pip</a>
+          <a class="button primary" href="#providers">See all providers</a>
+          <a class="button" href="#quickstart">Install with pip</a>
           <a class="button" href="https://github.com/Mihailorama/enrichfold">View on GitHub</a>
         </div>
       </div>
@@ -407,6 +450,72 @@
       <div class="principle"><strong>Evidence intact</strong><span>Keep URL, observation time, provider, and confidence with every claim.</span></div>
       <div class="principle"><strong>Review explicit</strong><span>Surface conflicts and inferred claims before automated action.</span></div>
     </div>
+
+    <section id="use-cases">
+      <div class="shell">
+        <div class="section-head">
+          <p class="eyebrow">Use cases</p>
+          <h2>Better records, fewer bad decisions.</h2>
+          <p>Enrichfold sits inside your own product or data pipeline. You choose the providers and pay them directly, and it keeps the evidence that shows why a value was accepted.</p>
+        </div>
+        <div class="usecases">
+          <article class="usecase"><h3>Lead and account enrichment</h3><p>Add industry, size, site, people and links to sales leads, with a source for each value.</p></article>
+          <article class="usecase"><h3>CRM data hygiene</h3><p>Catch conflicting values and send uncertain ones to review instead of overwriting good data.</p></article>
+          <article class="usecase"><h3>Company and partner research</h3><p>Pull search, SERP and answer-engine results into one cited research record.</p></article>
+          <article class="usecase"><h3>News on accounts</h3><p>Find recent articles about a company through Twingly News and You.com news results.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="providers">
+      <div class="shell">
+        <div class="section-head">
+          <p class="eyebrow">Providers</p>
+          <h2>23 sources behind one API.</h2>
+          <p>Bring your own keys and mix providers per request. Results from several engines are merged by URL with explainable scores.</p>
+        </div>
+        <div class="provider-grid">
+          <div class="provider-group">
+            <h3>AI web search</h3>
+            <p>Ranked results with snippets and excerpts.</p>
+            <ul>
+              <li>Exa</li><li>Parallel</li><li>Tavily</li><li>Linkup</li><li>You.com<span>web and news results</span></li><li>Jina</li><li>Seltz</li><li>TinyFish</li><li>Nimble</li><li>Browserbase</li><li>Keenable</li>
+            </ul>
+          </div>
+          <div class="provider-group">
+            <h3>Search engine results</h3>
+            <p>Google and Yandex result pages through SERP APIs.</p>
+            <ul>
+              <li>Serper<span>Google</span></li><li>SerpAPI<span>Google and Yandex</span></li><li>Scrapingdog<span>Google</span></li><li>Outscraper<span>Google</span></li><li>DuckDuckGo<span>no API key needed</span></li>
+            </ul>
+          </div>
+          <div class="provider-group">
+            <h3>News</h3>
+            <p>Articles from news sites, with publisher and date.</p>
+            <ul><li>Twingly News</li></ul>
+            <h3 style="margin-top:28px">People and company data</h3>
+            <p>Catalog endpoints with a cost ceiling per call.</p>
+            <ul><li>Treg<span>people search, company enrichment, email lookup, web search</span></li></ul>
+          </div>
+          <div class="provider-group">
+            <h3>Answer engines</h3>
+            <p>An answer plus the citations it is based on.</p>
+            <ul>
+              <li>Perplexity</li><li>Gemini<span>Google Search grounding</span></li><li>OpenAI<span>web search</span></li><li>OpenRouter<span>:online models</span></li>
+            </ul>
+          </div>
+          <div class="provider-group">
+            <h3>Page retrieval</h3>
+            <p>Read the pages behind search results.</p>
+            <ul><li><a href="https://scrapefold.com/">Scrapefold</a><span>page content by URL</span></li></ul>
+          </div>
+          <div class="provider-group">
+            <h3>Your own sources</h3>
+            <p>Internal databases, CRMs or any API: implement one discovery method and your data gets the same evidence and review rules.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section id="why">
       <div class="shell section-grid">
@@ -440,8 +549,8 @@
       <div class="shell section-grid">
         <div class="section-copy">
           <p class="eyebrow">Search connected</p>
-          <h2>Find sources across 12 search engines.</h2>
-          <p>Enrichfold searches Exa, Parallel, You.com, Tavily, Linkup, Seltz, TinyFish, Nimble, Browserbase, Serper, Keenable, DuckDuckGo, and Treg. It merges duplicate URLs with explainable scores. <a href="https://scrapefold.com/">Scrapefold</a> calls the same search API and handles page retrieval by URL.</p>
+          <h2>One call, any mix of engines.</h2>
+          <p>Pick any of the <a href="#providers">19 search engines</a> per request. Enrichfold runs them together and merges duplicate URLs with explainable scores. <a href="https://scrapefold.com/">Scrapefold</a> calls the same search API and handles page retrieval by URL.</p>
           <p>Search results remain sources. Use <code>WebSearchProvider</code> to map them into claims with evidence, then let <code>ResearchEngine</code> apply its review gates.</p>
         </div>
         <div class="code-card">
