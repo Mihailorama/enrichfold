@@ -15,7 +15,7 @@
   `answer` tools (`pip install "enrichfold[mcp]"`, works with mcp 1.x and 2.x).
 - `enrichfold install claude|codex|cursor|vscode|generic` registers the server
   in a client. Agent instructions at
-  https://mihailorama.github.io/enrichfold/install.md.
+  https://enrichfold.com/install.md.
 
 ## 0.10.0 — 2026-11-27
 

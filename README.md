@@ -4,7 +4,7 @@
 
 Provider-neutral, provenance-first entity enrichment for people and companies.
 
-[Website](https://mihailorama.github.io/enrichfold/) · [PyPI](https://pypi.org/project/enrichfold/) · [npm](https://www.npmjs.com/package/@mihailorama/enrichfold)
+[Website](https://enrichfold.com/) · [PyPI](https://pypi.org/project/enrichfold/) · [npm](https://www.npmjs.com/package/@mihailorama/enrichfold)
 
 `enrichfold` has an offline-first enrichment core and an optional web search
 package. Applications supply credentials. Search engines include Exa, Parallel,
@@ -383,7 +383,7 @@ enrichfold search "example.com company"
 multi-engine results), `list_engines` (key status) and `answer` (cited answer
 from Perplexity, Gemini, OpenAI or OpenRouter, model required). Keys come from
 the environment. Agent setup instructions:
-https://mihailorama.github.io/enrichfold/install.md
+https://enrichfold.com/install.md
 
 ### TypeScript / Node.js
 
