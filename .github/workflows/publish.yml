@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: Mihailorama/scrapefold
-          ref: c9b7b31825bd7c0fe36f099ef4433eaa95ea6b91
+          ref: 603dc12581a77a6a9e0b178e102506576646cf7c
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -21,7 +21,7 @@ jobs:
           python -m pip install --upgrade build twine
           python -m build --wheel --outdir "$PWD/dist" packages/enrichfold
           ls dist
-          test "$(ls dist)" = "enrichfold-0.15.0-py3-none-any.whl"
+          test "$(ls dist)" = "enrichfold-0.15.1-py3-none-any.whl"
           twine check dist/*
       - uses: actions/upload-artifact@v4
         with:
