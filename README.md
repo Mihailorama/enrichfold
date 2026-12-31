@@ -1,10 +1,14 @@
 # Enrichfold
 
+> **Enrichfold has moved into [Scrapefold](https://github.com/Mihailorama/scrapefold).**
+> This repository is archived and read-only. Install with `pip install scrapefold`: it includes
+> the `enrichfold` package and command. Please report issues in the Scrapefold repository.
+
 <!-- mcp-name: io.github.Mihailorama/enrichfold -->
 
 Provider-neutral, provenance-first entity enrichment for people and companies.
 
-[Website](https://enrichfold.com/) · [PyPI](https://pypi.org/project/enrichfold/) · [npm](https://www.npmjs.com/package/@mihailorama/enrichfold)
+[Website](https://scrapefold.com/) · [PyPI](https://pypi.org/project/enrichfold/) · [npm](https://www.npmjs.com/package/@mihailorama/enrichfold)
 
 `enrichfold` has an offline-first enrichment core and an optional web search
 package. Applications supply credentials. Search engines include Exa, Parallel,
